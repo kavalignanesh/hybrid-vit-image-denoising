@@ -164,6 +164,19 @@ Gnanesh Kavali
 
 GitHub: https://github.com/kavalignanesh
 
+
+## Application Screenshots
+
+### Application Homepage
+![Image denoising application homepage](screenshots/homepage.png)
+
+### Denoising Output
+![Noisy input and denoised output comparison](screenshots/denoising-output.png)
+
+### Results and Metrics
+![Denoising results and image quality metrics](screenshots/results.png)
+
+
 ## Hybrid ViT V2 Architecture
 
 The proposed model predicts an image correction with a Vision Transformer, refines that correction with a CNN, and adds both corrections to the noisy input.
