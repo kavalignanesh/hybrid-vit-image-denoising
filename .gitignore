@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+denoise_env/
+venv/
+.venv/
+
+# Secrets
+.env
+hf_login.py
+
+# Model weights: keep trained checkpoints
+*.pth
+*.pt
+*.onnx
+!vit_model/weights/
+!vit_model/weights/*.pth
+
+# Dataset and generated outputs
+dataset/
+outputs/
+
+# Generated image history
+static/history/
+static/input.jpg
+static/output.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
